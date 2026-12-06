@@ -1,6 +1,6 @@
 • Download the CDAT tool: https://update.cdat.lenovo.com/CDAT.exe
 
-• Unzip and run the CDAT1.26 executable as administrator. If a version pop-up appears, download the newer version.
+• Run the executable as administrator. If a version pop-up appears, download the newer version.
 
 • Selection option: All Data Collection
 
