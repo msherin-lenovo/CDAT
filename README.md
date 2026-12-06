@@ -1,6 +1,11 @@
 • Download the CDAT tool: https://update.cdat.lenovo.com/CDAT.exe
+
 • Unzip and run the CDAT1.26 executable as administrator. If a version pop-up appears, download the newer version.
+
 • Selection option: All Data Collection
+
 • Number of event days: 30
+
 • A ZIP file will be generated in the folder
+
 • A ZIP file will be generated in the folder. Please return it via your preferred sharing platform, transferxl.com, Google Drive, or attached to the case.
