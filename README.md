@@ -1,4 +1,4 @@
-• Download the CDAT tool: https://update.cdat.lenovo.com/CDAT.exe
+• Download the CDAT tool: https://update.cdat.lenovo.com/CDAT.exe [for ARM variant: https://update.cdat.lenovo.com/CDAT_ARM.exe]
 
 • Run the executable as administrator. If a version pop-up appears, download the newer version.
 
